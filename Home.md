@@ -23,4 +23,5 @@ C++HDL TestFifo, FIFO_WIDTH_BYTES: 64, FIFO_DEPTH: 65535, SHOWAHEAD: false... PA
 
 
 
+[cpphdl.pdf](https://github.com/user-attachments/files/24297702/cpphdl.pdf)
 
