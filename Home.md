@@ -24,9 +24,3 @@ C++HDL TestFifo, FIFO_WIDTH_BYTES: 64, FIFO_DEPTH: 65535, SHOWAHEAD: false... PA
 
 
 
-Speed comparison between cpphdl and Verilator running 100% same tests for large AI RTL:
-
-(VIDEO)
-
-https://github.com/user-attachments/assets/1d8b6d00-b8f2-4506-984a-bcdc737cb036
-
