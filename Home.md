@@ -1,3 +1,5 @@
 Presentation: [cpphdl.pdf](https://github.com/user-attachments/files/24297702/cpphdl.pdf)
 
 HFT presentation: [cpphdl-hft.pdf](https://github.com/user-attachments/files/33056210/cpphdl-hft.pdf)
+
+CppHDL book: [cpphdl_book.pdf](https://github.com/user-attachments/files/33215671/cpphdl_book.pdf)
