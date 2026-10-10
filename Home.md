@@ -3,3 +3,5 @@ Presentation: [cpphdl.pdf](https://github.com/user-attachments/files/24297702/cp
 HFT presentation: [cpphdl-hft.pdf](https://github.com/user-attachments/files/33056210/cpphdl-hft.pdf)
 
 CppHDL book: [cpphdl_book.pdf](https://github.com/user-attachments/files/33215671/cpphdl_book.pdf)
+
+CppHDL firtool: [cpphdl_chipyard_firtool.pdf](https://github.com/user-attachments/files/33281630/cpphdl_chipyard_firtool.pdf)
