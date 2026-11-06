@@ -5,3 +5,5 @@ HFT presentation: [cpphdl-hft.pdf](https://github.com/user-attachments/files/330
 CppHDL book: [cpphdl_book.pdf](https://github.com/user-attachments/files/33215671/cpphdl_book.pdf)
 
 CppHDL firtool: [cpphdl_chipyard_firtool.pdf](https://github.com/user-attachments/files/33281630/cpphdl_chipyard_firtool.pdf)
+
+Analog part: [analog.pdf](https://github.com/user-attachments/files/34481457/analog.pdf)
