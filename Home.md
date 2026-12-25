@@ -10,3 +10,5 @@ Analog part: [analog.pdf](https://github.com/user-attachments/files/34481457/ana
 
 Last testing results with 16 core vs Verilog/Verilator: <img alt="runtime-by-threads-16-paired" src="https://github.com/user-attachments/assets/722f6bf9-cc3e-4494-8b6b-13a91b05b7cf" />
 
+Earlier testing vs Chipyard: <img alt="1791631003455" src="https://github.com/user-attachments/assets/c5acf35b-d3ac-46ec-aee0-5d404c97d673" />
+
